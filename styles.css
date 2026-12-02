@@ -1,0 +1,197 @@
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.hero {
+    background: linear-gradient(135deg, #212529, #495057);
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.card {
+    border: none;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.genre-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.form-container {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    max-width: 650px;
+}
+
+.form-label {
+    font-weight: 600;
+}
+/* Manage Tracks page */
+
+.library-hero {
+    background: linear-gradient(135deg, #212529, #5b3c88);
+    color: white;
+    padding: 55px 20px;
+}
+
+.management-panel {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+#songTableBody td {
+    vertical-align: middle;
+}
+
+#searchInput:focus,
+.form-control:focus,
+.form-select:focus {
+    border-color: #7652a8;
+    box-shadow: 0 0 0 0.2rem rgba(118, 82, 168, 0.2);
+}
+
+@media (max-width: 576px) {
+    .management-panel {
+        padding: 20px 16px;
+    }
+
+    .library-hero {
+        padding: 40px 15px;
+    }
+}
+
+/* Event Registration Page */
+
+.event-registration-container {
+    max-width: 750px;
+    padding: 35px;
+}
+
+.event-registration-container h1 {
+    color: #212529;
+    font-weight: bold;
+}
+
+.event-registration-container h4 {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.event-registration-container .form-control,
+.event-registration-container .form-select {
+    padding: 10px 12px;
+}
+
+.event-registration-container .form-check {
+    margin-bottom: 8px;
+}
+
+.event-registration-container textarea {
+    resize: vertical;
+}
+
+.event-registration-container hr {
+    margin: 25px 0;
+}
+
+/* Billing Details Page */
+
+.billing-container,
+.returns-container {
+    max-width: 850px;
+    padding: 30px;
+}
+
+.billing-container h4,
+.returns-container h4 {
+    font-weight: 600;
+}
+
+.billing-container .form-control,
+.billing-container .form-select,
+.returns-container .form-control,
+.returns-container .form-select {
+    padding: 10px 12px;
+}
+
+.billing-container .card,
+.returns-container .card {
+    border-radius: 10px;
+}
+
+/* Returns Page */
+
+.return-product-card {
+    transition: box-shadow 0.2s ease;
+}
+
+.return-product-card:hover {
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.return-product-card img {
+    max-height: 120px;
+    object-fit: contain;
+}
+
+
+/* Billing and Returns Buttons */
+
+.billing-container .btn-primary,
+.returns-container .btn-primary {
+    background-color: #5b3c88;
+    border-color: #5b3c88;
+    color: white;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.billing-container .btn-primary:hover,
+.returns-container .btn-primary:hover {
+    background-color: #452d69;
+    border-color: #452d69;
+}
+
+.billing-container .btn-primary:focus,
+.returns-container .btn-primary:focus {
+    box-shadow: 0 0 0 0.2rem rgba(91, 60, 136, 0.25);
+}
+
+
+/* Responsive Form Styling */
+
+@media (max-width: 576px) {
+    .billing-container,
+    .returns-container,
+    .event-registration-container {
+        padding: 20px 16px;
+    }
+}
